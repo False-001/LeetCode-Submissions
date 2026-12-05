@@ -18,11 +18,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/False-001/LeetCode-Submissions/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/False-001/LeetCode-Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [1357-apply-discount-every-n-orders](https://github.com/False-001/LeetCode-Submissions/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/False-001/LeetCode-Submissions/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/False-001/LeetCode-Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [1357-apply-discount-every-n-orders](https://github.com/False-001/LeetCode-Submissions/tree/master/1357-apply-discount-every-n-orders) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -47,4 +49,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/False-001/LeetCode-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/False-001/LeetCode-Submissions/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->

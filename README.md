@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/False-001/LeetCode-Submissions/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/False-001/LeetCode-Submissions/tree/master/0004-median-of-two-sorted-arrays) |
 | [1202-smallest-string-with-swaps](https://github.com/False-001/LeetCode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/False-001/LeetCode-Submissions/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
@@ -71,4 +72,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/False-001/LeetCode-Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Binary Search
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/False-001/LeetCode-Submissions/tree/master/0004-median-of-two-sorted-arrays) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/False-001/LeetCode-Submissions/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->

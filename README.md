@@ -53,4 +53,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/False-001/LeetCode-Submissions/tree/master/1357-apply-discount-every-n-orders) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/False-001/LeetCode-Submissions/tree/master/0002-add-two-numbers) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/False-001/LeetCode-Submissions/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/False-001/LeetCode-Submissions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->

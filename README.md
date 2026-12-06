@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/False-001/LeetCode-Submissions/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/False-001/LeetCode-Submissions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/False-001/LeetCode-Submissions/tree/master/0032-longest-valid-parentheses) |
+| [0115-distinct-subsequences](https://github.com/False-001/LeetCode-Submissions/tree/master/0115-distinct-subsequences) |
 | [1202-smallest-string-with-swaps](https://github.com/False-001/LeetCode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/False-001/LeetCode-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/False-001/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/False-001/LeetCode-Submissions/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/False-001/LeetCode-Submissions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/False-001/LeetCode-Submissions/tree/master/0032-longest-valid-parentheses) |
+| [0115-distinct-subsequences](https://github.com/False-001/LeetCode-Submissions/tree/master/0115-distinct-subsequences) |
 ## Manacher
 |  |
 | ------- |

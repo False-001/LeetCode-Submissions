@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/False-001/LeetCode-Submissions/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/False-001/LeetCode-Submissions/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/False-001/LeetCode-Submissions/tree/master/0008-string-to-integer-atoi) |
+| [0010-regular-expression-matching](https://github.com/False-001/LeetCode-Submissions/tree/master/0010-regular-expression-matching) |
 | [1202-smallest-string-with-swaps](https://github.com/False-001/LeetCode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/False-001/LeetCode-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/False-001/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/False-001/LeetCode-Submissions/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/False-001/LeetCode-Submissions/tree/master/0010-regular-expression-matching) |
 ## Sliding Window
 |  |
 | ------- |
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/False-001/LeetCode-Submissions/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/False-001/LeetCode-Submissions/tree/master/0010-regular-expression-matching) |
 ## Manacher
 |  |
 | ------- |

@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/False-001/LeetCode-Submissions/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/False-001/LeetCode-Submissions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/False-001/LeetCode-Submissions/tree/master/0032-longest-valid-parentheses) |
+| [0214-shortest-palindrome](https://github.com/False-001/LeetCode-Submissions/tree/master/0214-shortest-palindrome) |
 | [1202-smallest-string-with-swaps](https://github.com/False-001/LeetCode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/False-001/LeetCode-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/False-001/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/False-001/LeetCode-Submissions/tree/master/0005-longest-palindromic-substring) |
+| [0214-shortest-palindrome](https://github.com/False-001/LeetCode-Submissions/tree/master/0214-shortest-palindrome) |
 ## Graph Theory
 |  |
 | ------- |
@@ -192,4 +194,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/False-001/LeetCode-Submissions/tree/master/0207-course-schedule) |
+## Rolling Hash
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/False-001/LeetCode-Submissions/tree/master/0214-shortest-palindrome) |
+## String Matching
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/False-001/LeetCode-Submissions/tree/master/0214-shortest-palindrome) |
+## Hash Function
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/False-001/LeetCode-Submissions/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/False-001/LeetCode-Submissions/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/False-001/LeetCode-Submissions/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->

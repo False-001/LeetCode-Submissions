@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/False-001/LeetCode-Submissions/tree/master/0008-string-to-integer-atoi) |
 | [0010-regular-expression-matching](https://github.com/False-001/LeetCode-Submissions/tree/master/0010-regular-expression-matching) |
 | [0012-integer-to-roman](https://github.com/False-001/LeetCode-Submissions/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/False-001/LeetCode-Submissions/tree/master/0013-roman-to-integer) |
 | [1202-smallest-string-with-swaps](https://github.com/False-001/LeetCode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/False-001/LeetCode-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/False-001/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/False-001/LeetCode-Submissions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/False-001/LeetCode-Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/False-001/LeetCode-Submissions/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/False-001/LeetCode-Submissions/tree/master/0013-roman-to-integer) |
 | [1202-smallest-string-with-swaps](https://github.com/False-001/LeetCode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/False-001/LeetCode-Submissions/tree/master/1357-apply-discount-every-n-orders) |
 ## Depth-First Search
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/False-001/LeetCode-Submissions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/False-001/LeetCode-Submissions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/False-001/LeetCode-Submissions/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/False-001/LeetCode-Submissions/tree/master/0013-roman-to-integer) |
 ## Recursion
 |  |
 | ------- |

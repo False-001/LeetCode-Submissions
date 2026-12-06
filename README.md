@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/False-001/LeetCode-Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/False-001/LeetCode-Submissions/tree/master/0005-longest-palindromic-substring) |
+| [0006-zigzag-conversion](https://github.com/False-001/LeetCode-Submissions/tree/master/0006-zigzag-conversion) |
 | [1202-smallest-string-with-swaps](https://github.com/False-001/LeetCode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/False-001/LeetCode-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/False-001/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |

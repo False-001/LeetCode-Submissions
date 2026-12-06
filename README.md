@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/False-001/LeetCode-Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/False-001/LeetCode-Submissions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/False-001/LeetCode-Submissions/tree/master/0013-roman-to-integer) |
+| [0146-lru-cache](https://github.com/False-001/LeetCode-Submissions/tree/master/0146-lru-cache) |
 | [1202-smallest-string-with-swaps](https://github.com/False-001/LeetCode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/False-001/LeetCode-Submissions/tree/master/1357-apply-discount-every-n-orders) |
 ## Depth-First Search
@@ -85,11 +86,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/False-001/LeetCode-Submissions/tree/master/0146-lru-cache) |
 | [1357-apply-discount-every-n-orders](https://github.com/False-001/LeetCode-Submissions/tree/master/1357-apply-discount-every-n-orders) |
 ## Linked List
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/False-001/LeetCode-Submissions/tree/master/0002-add-two-numbers) |
+| [0146-lru-cache](https://github.com/False-001/LeetCode-Submissions/tree/master/0146-lru-cache) |
 ## Math
 |  |
 | ------- |
@@ -164,4 +167,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/False-001/LeetCode-Submissions/tree/master/0056-merge-intervals) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/False-001/LeetCode-Submissions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->

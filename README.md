@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/False-001/LeetCode-Submissions/tree/master/0207-course-schedule) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/False-001/LeetCode-Submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/False-001/LeetCode-Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/False-001/LeetCode-Submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/False-001/LeetCode-Submissions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/False-001/LeetCode-Submissions/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/False-001/LeetCode-Submissions/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/False-001/LeetCode-Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/False-001/LeetCode-Submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Union-Find
 |  |
 | ------- |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/False-001/LeetCode-Submissions/tree/master/0207-course-schedule) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/False-001/LeetCode-Submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/False-001/LeetCode-Submissions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
 |  |
@@ -241,10 +244,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/False-001/LeetCode-Submissions/tree/master/0207-course-schedule) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/False-001/LeetCode-Submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/False-001/LeetCode-Submissions/tree/master/0207-course-schedule) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/False-001/LeetCode-Submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Rolling Hash
 |  |
 | ------- |

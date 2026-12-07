@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/False-001/LeetCode-Submissions/tree/master/0013-roman-to-integer) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/False-001/LeetCode-Submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/False-001/LeetCode-Submissions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0728-self-dividing-numbers](https://github.com/False-001/LeetCode-Submissions/tree/master/0728-self-dividing-numbers) |
 ## Recursion
 |  |
 | ------- |

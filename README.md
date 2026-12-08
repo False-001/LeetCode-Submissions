@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/False-001/LeetCode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/False-001/LeetCode-Submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/False-001/LeetCode-Submissions/tree/master/1267-count-servers-that-communicate) |
+| [1352-product-of-the-last-k-numbers](https://github.com/False-001/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/False-001/LeetCode-Submissions/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/False-001/LeetCode-Submissions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/False-001/LeetCode-Submissions/tree/master/2256-minimum-average-difference) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/False-001/LeetCode-Submissions/tree/master/0146-lru-cache) |
+| [1352-product-of-the-last-k-numbers](https://github.com/False-001/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/False-001/LeetCode-Submissions/tree/master/1357-apply-discount-every-n-orders) |
 ## Linked List
 |  |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0728-self-dividing-numbers](https://github.com/False-001/LeetCode-Submissions/tree/master/0728-self-dividing-numbers) |
 | [0836-rectangle-overlap](https://github.com/False-001/LeetCode-Submissions/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/False-001/LeetCode-Submissions/tree/master/1201-ugly-number-iii) |
+| [1352-product-of-the-last-k-numbers](https://github.com/False-001/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 ## Recursion
 |  |
 | ------- |
@@ -336,5 +339,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/False-001/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/False-001/LeetCode-Submissions/tree/master/2256-minimum-average-difference) |
+## Data Stream
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/False-001/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 <!---LeetCode Topics End-->

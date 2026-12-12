@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/False-001/LeetCode-Submissions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/False-001/LeetCode-Submissions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/False-001/LeetCode-Submissions/tree/master/0018-4sum) |
+| [0046-permutations](https://github.com/False-001/LeetCode-Submissions/tree/master/0046-permutations) |
 | [0056-merge-intervals](https://github.com/False-001/LeetCode-Submissions/tree/master/0056-merge-intervals) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/False-001/LeetCode-Submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/False-001/LeetCode-Submissions/tree/master/0198-house-robber) |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/False-001/LeetCode-Submissions/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/False-001/LeetCode-Submissions/tree/master/0046-permutations) |
 | [0301-remove-invalid-parentheses](https://github.com/False-001/LeetCode-Submissions/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/False-001/LeetCode-Submissions/tree/master/1096-brace-expansion-ii) |
 ## Bracket Sequences

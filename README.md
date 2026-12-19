@@ -492,4 +492,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/False-001/LeetCode-Submissions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/False-001/LeetCode-Submissions/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
